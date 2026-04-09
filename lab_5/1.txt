@@ -1,0 +1,963 @@
+Number of MPI processes allocated: 16
+PBS_NODEFILE:
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn204.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+cn205.hpc.nusc.ru
+
+==============================
+Running with 16 MPI processes
+Rank 0 -> Rank 8 SEND task 590
+Rank 8 GOT task 590 from Rank 0
+Rank 0 -> Rank 2 SEND task 470
+Rank 2 GOT task 470 from Rank 0
+Rank 0 -> Rank 8 SEND task 561
+Rank 8 GOT task 561 from Rank 0
+Rank 0 -> Rank 2 SEND task 82
+Rank 2 GOT task 82 from Rank 0
+Rank 0 -> Rank 2 SEND task 484
+Rank 2 GOT task 484 from Rank 0
+Rank 0 -> Rank 8 SEND task 662
+Rank 8 GOT task 662 from Rank 0
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 2 SEND task 972
+Rank 2 GOT task 972 from Rank 1
+Rank 0 GOT task 649 from Rank 1
+Rank 1 -> Rank 0 SEND task 649
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 8 SEND task 730
+Rank 8 GOT task 730 from Rank 1
+Rank 0 -> Rank 2 NO TASK
+Rank 0 GOT task 484 from Rank 1
+Rank 1 -> Rank 0 SEND task 484
+Rank 1 -> Rank 2 SEND task 988
+Rank 2 GOT task 988 from Rank 1
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 8 SEND task 636
+Rank 8 GOT task 636 from Rank 3
+Rank 0 -> Rank 7 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 3 -> Rank 7 SEND task 980
+Rank 7 GOT task 980 from Rank 3
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 0 GOT task 494 from Rank 3
+Rank 3 -> Rank 0 SEND task 494
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 8 SEND task 452
+Rank 8 GOT task 452 from Rank 3
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 1 GOT task 669 from Rank 3
+Rank 3 -> Rank 1 SEND task 669
+Rank 0 -> Rank 2 NO TASK
+Rank 0 GOT task 544 from Rank 3
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 SEND task 544
+Rank 1 -> Rank 2 NO TASK
+Rank 2 GOT task 279 from Rank 3
+Rank 3 -> Rank 2 SEND task 279
+Rank 0 -> Rank 2 NO TASK
+Rank 0 -> Rank 7 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 3 -> Rank 7 SEND task 637
+Rank 7 GOT task 637 from Rank 3
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 8 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 2 GOT task 848 from Rank 4
+Rank 4 -> Rank 2 SEND task 848
+Rank 4 -> Rank 8 NO TASK
+Rank 5 -> Rank 8 SEND task 976
+Rank 8 GOT task 976 from Rank 5
+Rank 0 -> Rank 11 NO TASK
+Rank 1 -> Rank 11 NO TASK
+Rank 2 -> Rank 11 NO TASK
+Rank 3 -> Rank 11 NO TASK
+Rank 4 -> Rank 11 NO TASK
+Rank 5 -> Rank 11 SEND task 94
+Rank 11 GOT task 94 from Rank 5
+Rank 0 -> Rank 11 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 1 -> Rank 11 NO TASK
+Rank 2 -> Rank 11 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 3 -> Rank 11 NO TASK
+Rank 0 GOT task 389 from Rank 5
+Rank 4 -> Rank 0 NO TASK
+Rank 4 -> Rank 11 NO TASK
+Rank 5 -> Rank 0 SEND task 389
+Rank 5 -> Rank 11 SEND task 985
+Rank 11 GOT task 985 from Rank 5
+Rank 0 -> Rank 1 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 1 GOT task 773 from Rank 5
+Rank 4 -> Rank 1 NO TASK
+Rank 5 -> Rank 1 SEND task 773
+Rank 0 -> Rank 7 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 3 -> Rank 7 NO TASK
+Rank 0 -> Rank 10 NO TASK
+Rank 1 -> Rank 10 NO TASK
+Rank 2 -> Rank 10 NO TASK
+Rank 3 -> Rank 10 NO TASK
+Rank 4 -> Rank 7 NO TASK
+Rank 4 -> Rank 10 NO TASK
+Rank 5 -> Rank 7 NO TASK
+Rank 5 -> Rank 10 NO TASK
+Rank 6 -> Rank 7 SEND task 174
+Rank 7 GOT task 174 from Rank 6
+Rank 6 -> Rank 10 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 5 -> Rank 0 NO TASK
+Rank 6 -> Rank 0 NO TASK
+Rank 7 -> Rank 0 NO TASK
+Rank 7 -> Rank 10 NO TASK
+Rank 8 -> Rank 10 NO TASK
+Rank 8 -> Rank 0 NO TASK
+Rank 9 -> Rank 10 SEND task 21
+Rank 9 -> Rank 0 SEND task 384
+Rank 0 GOT task 384 from Rank 9
+Rank 10 GOT task 21 from Rank 9
+Rank 0 -> Rank 5 NO TASK
+Rank 0 -> Rank 10 NO TASK
+Rank 0 -> Rank 7 NO TASK
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 5 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 1 -> Rank 10 NO TASK
+Rank 2 -> Rank 5 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 2 -> Rank 10 NO TASK
+Rank 3 -> Rank 5 NO TASK
+Rank 3 -> Rank 7 NO TASK
+Rank 3 -> Rank 10 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 4 -> Rank 2 NO TASK
+Rank 4 -> Rank 5 NO TASK
+Rank 4 -> Rank 7 NO TASK
+Rank 4 -> Rank 10 NO TASK
+Rank 5 -> Rank 2 NO TASK
+Rank 5 -> Rank 7 NO TASK
+Rank 5 -> Rank 10 NO TASK
+Rank 6 -> Rank 5 NO TASK
+Rank 6 -> Rank 2 NO TASK
+Rank 6 -> Rank 7 NO TASK
+Rank 7 -> Rank 5 NO TASK
+Rank 7 -> Rank 2 NO TASK
+Rank 6 -> Rank 10 NO TASK
+Rank 7 -> Rank 10 NO TASK
+Rank 8 -> Rank 5 NO TASK
+Rank 8 -> Rank 2 NO TASK
+Rank 8 -> Rank 7 NO TASK
+Rank 8 -> Rank 10 NO TASK
+Rank 9 -> Rank 10 SEND task 973
+Rank 5 GOT task 559 from Rank 9
+Rank 9 -> Rank 5 SEND task 559
+Rank 9 -> Rank 2 NO TASK
+Rank 9 -> Rank 7 NO TASK
+Rank 10 GOT task 973 from Rank 9
+Rank 10 -> Rank 7 NO TASK
+Rank 10 -> Rank 2 NO TASK
+Rank 11 -> Rank 7 NO TASK
+Rank 11 -> Rank 2 NO TASK
+Rank 2 GOT task 190 from Rank 12
+Rank 12 -> Rank 7 SEND task 672
+Rank 12 -> Rank 2 SEND task 190
+Rank 7 GOT task 672 from Rank 12
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 3 -> Rank 8 NO TASK
+Rank 0 -> Rank 4 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 4 -> Rank 8 NO TASK
+Rank 5 -> Rank 0 NO TASK
+Rank 5 -> Rank 8 NO TASK
+Rank 6 -> Rank 0 NO TASK
+Rank 7 -> Rank 0 NO TASK
+Rank 6 -> Rank 8 NO TASK
+Rank 7 -> Rank 8 NO TASK
+Rank 8 -> Rank 0 NO TASK
+Rank 9 -> Rank 8 NO TASK
+Rank 9 -> Rank 0 NO TASK
+Rank 8 GOT task 71 from Rank 12
+Rank 10 -> Rank 8 NO TASK
+Rank 10 -> Rank 0 NO TASK
+Rank 11 -> Rank 8 NO TASK
+Rank 11 -> Rank 0 NO TASK
+Rank 12 -> Rank 8 SEND task 71
+Rank 12 -> Rank 0 NO TASK
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 4 -> Rank 2 NO TASK
+Rank 5 -> Rank 2 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 4 -> Rank 1 NO TASK
+Rank 5 -> Rank 1 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 13 -> Rank 0 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 14 -> Rank 0 SEND task 516
+Rank 0 GOT task 516 from Rank 14
+Rank 6 -> Rank 1 NO TASK
+Rank 6 -> Rank 2 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 7 -> Rank 1 NO TASK
+Rank 7 -> Rank 2 NO TASK
+Rank 8 -> Rank 1 NO TASK
+Rank 8 -> Rank 2 NO TASK
+Rank 9 -> Rank 1 NO TASK
+Rank 9 -> Rank 2 NO TASK
+Rank 0 -> Rank 3 NO TASK
+Rank 0 -> Rank 8 NO TASK
+Rank 0 -> Rank 13 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 8 -> Rank 4 NO TASK
+Rank 8 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 4 -> Rank 3 NO TASK
+Rank 5 -> Rank 4 NO TASK
+Rank 5 -> Rank 3 NO TASK
+Rank 6 -> Rank 4 NO TASK
+Rank 6 -> Rank 3 NO TASK
+Rank 7 -> Rank 4 NO TASK
+Rank 7 -> Rank 3 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 8 NO TASK
+Rank 4 -> Rank 8 NO TASK
+Rank 5 -> Rank 8 NO TASK
+Rank 6 -> Rank 8 NO TASK
+Rank 7 -> Rank 8 NO TASK
+Rank 0 -> Rank 11 NO TASK
+Rank 10 -> Rank 1 NO TASK
+Rank 10 -> Rank 2 NO TASK
+Rank 11 -> Rank 1 NO TASK
+Rank 11 -> Rank 2 NO TASK
+Rank 12 -> Rank 2 NO TASK
+Rank 12 -> Rank 1 NO TASK
+Rank 2 GOT task 633 from Rank 14
+Rank 13 -> Rank 2 NO TASK
+Rank 13 -> Rank 1 NO TASK
+Rank 14 -> Rank 2 SEND task 633
+Rank 14 -> Rank 1 SEND task 767
+Rank 1 GOT task 767 from Rank 14
+Rank 0 -> Rank 9 NO TASK
+Rank 9 -> Rank 8 NO TASK
+Rank 9 -> Rank 4 NO TASK
+Rank 9 -> Rank 3 NO TASK
+Rank 10 -> Rank 8 NO TASK
+Rank 10 -> Rank 4 NO TASK
+Rank 10 -> Rank 3 NO TASK
+Rank 11 -> Rank 8 NO TASK
+Rank 11 -> Rank 4 NO TASK
+Rank 11 -> Rank 3 NO TASK
+Rank 12 -> Rank 8 NO TASK
+Rank 12 -> Rank 4 NO TASK
+Rank 13 -> Rank 8 NO TASK
+Rank 14 -> Rank 8 SEND task 336
+Rank 8 GOT task 336 from Rank 14
+Rank 12 -> Rank 3 NO TASK
+Rank 13 -> Rank 4 NO TASK
+Rank 13 -> Rank 3 NO TASK
+Rank 14 -> Rank 4 SEND task 528
+Rank 3 GOT task 591 from Rank 14
+Rank 14 -> Rank 3 SEND task 591
+Rank 4 GOT task 528 from Rank 14
+Rank 0 -> Rank 6 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 1 -> Rank 13 NO TASK
+Rank 1 -> Rank 11 NO TASK
+Rank 1 -> Rank 9 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 2 -> Rank 13 NO TASK
+Rank 2 -> Rank 9 NO TASK
+Rank 2 -> Rank 11 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 3 -> Rank 13 NO TASK
+Rank 3 -> Rank 9 NO TASK
+Rank 3 -> Rank 11 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 4 -> Rank 13 NO TASK
+Rank 4 -> Rank 9 NO TASK
+Rank 4 -> Rank 11 NO TASK
+Rank 5 -> Rank 6 NO TASK
+Rank 5 -> Rank 13 NO TASK
+Rank 5 -> Rank 9 NO TASK
+Rank 5 -> Rank 11 NO TASK
+Rank 7 -> Rank 6 NO TASK
+Rank 8 -> Rank 6 NO TASK
+Rank 0 -> Rank 12 NO TASK
+Rank 6 -> Rank 13 NO TASK
+Rank 6 -> Rank 11 NO TASK
+Rank 6 -> Rank 9 NO TASK
+Rank 7 -> Rank 13 NO TASK
+Rank 7 -> Rank 11 NO TASK
+Rank 7 -> Rank 9 NO TASK
+Rank 8 -> Rank 13 NO TASK
+Rank 8 -> Rank 11 NO TASK
+Rank 8 -> Rank 9 NO TASK
+Rank 9 -> Rank 6 NO TASK
+Rank 9 -> Rank 11 NO TASK
+Rank 9 -> Rank 13 NO TASK
+Rank 10 -> Rank 9 NO TASK
+Rank 10 -> Rank 11 NO TASK
+Rank 10 -> Rank 13 NO TASK
+Rank 10 -> Rank 6 NO TASK
+Rank 11 -> Rank 9 NO TASK
+Rank 11 -> Rank 13 NO TASK
+Rank 12 -> Rank 9 NO TASK
+Rank 12 -> Rank 11 NO TASK
+Rank 12 -> Rank 13 NO TASK
+Rank 13 -> Rank 9 NO TASK
+Rank 13 -> Rank 11 NO TASK
+Rank 14 -> Rank 13 SEND task 611
+Rank 14 -> Rank 9 SEND task 89
+Rank 11 -> Rank 6 NO TASK
+Rank 13 GOT task 611 from Rank 14
+Rank 9 GOT task 89 from Rank 14
+Rank 14 -> Rank 11 SEND task 124
+Rank 11 GOT task 124 from Rank 14
+Rank 12 -> Rank 6 NO TASK
+Rank 1 -> Rank 12 NO TASK
+Rank 2 -> Rank 12 NO TASK
+Rank 3 -> Rank 12 NO TASK
+Rank 13 -> Rank 6 NO TASK
+Rank 4 -> Rank 12 NO TASK
+Rank 5 -> Rank 12 NO TASK
+Rank 6 -> Rank 12 NO TASK
+Rank 7 -> Rank 12 NO TASK
+Rank 8 -> Rank 12 NO TASK
+Rank 9 -> Rank 12 NO TASK
+Rank 14 -> Rank 6 NO TASK
+Rank 10 -> Rank 12 NO TASK
+Rank 11 -> Rank 12 NO TASK
+Rank 15 -> Rank 6 SEND task 464
+Rank 6 GOT task 464 from Rank 15
+Rank 0 -> Rank 5 NO TASK
+Rank 0 -> Rank 9 NO TASK
+Rank 0 -> Rank 11 NO TASK
+Rank 1 -> Rank 5 NO TASK
+Rank 1 -> Rank 9 NO TASK
+Rank 2 -> Rank 5 NO TASK
+Rank 2 -> Rank 9 NO TASK
+Rank 3 -> Rank 5 NO TASK
+Rank 4 -> Rank 5 NO TASK
+Rank 3 -> Rank 9 NO TASK
+Rank 4 -> Rank 9 NO TASK
+Rank 5 -> Rank 9 NO TASK
+Rank 1 -> Rank 11 NO TASK
+Rank 2 -> Rank 11 NO TASK
+Rank 3 -> Rank 11 NO TASK
+Rank 4 -> Rank 11 NO TASK
+Rank 5 -> Rank 11 NO TASK
+Rank 13 -> Rank 12 NO TASK
+Rank 14 -> Rank 12 NO TASK
+Rank 15 -> Rank 12 NO TASK
+Rank 6 -> Rank 5 NO TASK
+Rank 6 -> Rank 9 NO TASK
+Rank 6 -> Rank 11 NO TASK
+Rank 7 -> Rank 5 NO TASK
+Rank 7 -> Rank 11 NO TASK
+Rank 7 -> Rank 9 NO TASK
+Rank 8 -> Rank 5 NO TASK
+Rank 8 -> Rank 9 NO TASK
+Rank 8 -> Rank 11 NO TASK
+Rank 9 -> Rank 5 NO TASK
+Rank 9 -> Rank 11 NO TASK
+Rank 0 -> Rank 7 NO TASK
+Rank 0 -> Rank 8 NO TASK
+Rank 1 -> Rank 8 NO TASK
+Rank 2 -> Rank 8 NO TASK
+Rank 3 -> Rank 8 NO TASK
+Rank 4 -> Rank 8 NO TASK
+Rank 5 -> Rank 8 NO TASK
+Rank 6 -> Rank 8 NO TASK
+Rank 7 -> Rank 8 NO TASK
+Rank 9 -> Rank 8 NO TASK
+Rank 10 -> Rank 8 NO TASK
+Rank 10 -> Rank 9 NO TASK
+Rank 10 -> Rank 11 NO TASK
+Rank 10 -> Rank 5 NO TASK
+Rank 11 -> Rank 8 NO TASK
+Rank 11 -> Rank 9 NO TASK
+Rank 11 -> Rank 5 NO TASK
+Rank 12 -> Rank 8 NO TASK
+Rank 12 -> Rank 9 NO TASK
+Rank 12 -> Rank 11 NO TASK
+Rank 12 -> Rank 5 NO TASK
+Rank 13 -> Rank 8 NO TASK
+Rank 13 -> Rank 9 NO TASK
+Rank 13 -> Rank 11 NO TASK
+Rank 13 -> Rank 5 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 3 -> Rank 7 NO TASK
+Rank 14 -> Rank 8 NO TASK
+Rank 14 -> Rank 9 NO TASK
+Rank 14 -> Rank 11 NO TASK
+Rank 14 -> Rank 5 NO TASK
+Rank 15 -> Rank 8 NO TASK
+Rank 15 -> Rank 9 NO TASK
+Rank 15 -> Rank 11 NO TASK
+Rank 15 -> Rank 5 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 4 -> Rank 7 NO TASK
+Rank 5 -> Rank 0 NO TASK
+Rank 5 -> Rank 7 NO TASK
+Rank 6 -> Rank 0 NO TASK
+Rank 6 -> Rank 7 NO TASK
+Rank 7 -> Rank 0 NO TASK
+Rank 8 -> Rank 0 NO TASK
+Rank 8 -> Rank 7 NO TASK
+Rank 9 -> Rank 0 NO TASK
+Rank 9 -> Rank 7 NO TASK
+Rank 10 -> Rank 0 NO TASK
+Rank 10 -> Rank 7 NO TASK
+Rank 11 -> Rank 0 NO TASK
+Rank 11 -> Rank 7 NO TASK
+Rank 12 -> Rank 0 NO TASK
+Rank 12 -> Rank 7 NO TASK
+Rank 13 -> Rank 0 NO TASK
+Rank 13 -> Rank 7 NO TASK
+Rank 14 -> Rank 0 NO TASK
+Rank 14 -> Rank 7 NO TASK
+Rank 15 -> Rank 0 NO TASK
+Rank 15 -> Rank 7 NO TASK
+Rank 0 -> Rank 4 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 0 -> Rank 3 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 5 -> Rank 4 NO TASK
+Rank 6 -> Rank 4 NO TASK
+Rank 7 -> Rank 4 NO TASK
+Rank 8 -> Rank 4 NO TASK
+Rank 9 -> Rank 4 NO TASK
+Rank 0 -> Rank 10 NO TASK
+Rank 10 -> Rank 4 NO TASK
+Rank 11 -> Rank 4 NO TASK
+Rank 12 -> Rank 4 NO TASK
+Rank 13 -> Rank 4 NO TASK
+Rank 14 -> Rank 4 NO TASK
+Rank 15 -> Rank 4 NO TASK
+Rank 0 -> Rank 6 NO TASK
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 1 -> Rank 10 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 2 -> Rank 10 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 3 -> Rank 10 NO TASK
+Rank 4 -> Rank 2 NO TASK
+Rank 4 -> Rank 3 NO TASK
+Rank 4 -> Rank 10 NO TASK
+Rank 5 -> Rank 2 NO TASK
+Rank 5 -> Rank 3 NO TASK
+Rank 6 -> Rank 2 NO TASK
+Rank 6 -> Rank 3 NO TASK
+Rank 7 -> Rank 2 NO TASK
+Rank 7 -> Rank 3 NO TASK
+Rank 5 -> Rank 10 NO TASK
+Rank 6 -> Rank 10 NO TASK
+Rank 7 -> Rank 10 NO TASK
+Rank 8 -> Rank 2 NO TASK
+Rank 8 -> Rank 3 NO TASK
+Rank 9 -> Rank 2 NO TASK
+Rank 9 -> Rank 3 NO TASK
+Rank 9 -> Rank 10 NO TASK
+Rank 10 -> Rank 2 NO TASK
+Rank 10 -> Rank 3 NO TASK
+Rank 8 -> Rank 10 NO TASK
+Rank 11 -> Rank 2 NO TASK
+Rank 11 -> Rank 3 NO TASK
+Rank 11 -> Rank 10 NO TASK
+Rank 12 -> Rank 2 NO TASK
+Rank 12 -> Rank 10 NO TASK
+Rank 12 -> Rank 3 NO TASK
+Rank 13 -> Rank 10 NO TASK
+Rank 13 -> Rank 2 NO TASK
+Rank 13 -> Rank 3 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 5 -> Rank 6 NO TASK
+Rank 7 -> Rank 6 NO TASK
+Rank 8 -> Rank 6 NO TASK
+Rank 9 -> Rank 6 NO TASK
+Rank 10 -> Rank 6 NO TASK
+Rank 11 -> Rank 6 NO TASK
+Rank 12 -> Rank 6 NO TASK
+Rank 13 -> Rank 6 NO TASK
+Rank 14 -> Rank 10 NO TASK
+Rank 14 -> Rank 2 NO TASK
+Rank 14 -> Rank 3 NO TASK
+Rank 14 -> Rank 6 NO TASK
+Rank 15 -> Rank 10 NO TASK
+Rank 15 -> Rank 6 NO TASK
+Rank 15 -> Rank 2 NO TASK
+Rank 15 -> Rank 3 NO TASK
+Rank 0 -> Rank 13 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 13 NO TASK
+Rank 2 -> Rank 13 NO TASK
+Rank 3 -> Rank 13 NO TASK
+Rank 4 -> Rank 13 NO TASK
+Rank 5 -> Rank 13 NO TASK
+Rank 6 -> Rank 13 NO TASK
+Rank 7 -> Rank 13 NO TASK
+Rank 8 -> Rank 13 NO TASK
+Rank 9 -> Rank 13 NO TASK
+Rank 10 -> Rank 13 NO TASK
+Rank 11 -> Rank 13 NO TASK
+Rank 12 -> Rank 13 NO TASK
+Rank 14 -> Rank 13 NO TASK
+Rank 15 -> Rank 13 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 4 -> Rank 1 NO TASK
+Rank 5 -> Rank 1 NO TASK
+Rank 6 -> Rank 1 NO TASK
+Rank 7 -> Rank 1 NO TASK
+Rank 8 -> Rank 1 NO TASK
+Rank 9 -> Rank 1 NO TASK
+Rank 10 -> Rank 1 NO TASK
+Rank 11 -> Rank 1 NO TASK
+Rank 12 -> Rank 1 NO TASK
+Rank 13 -> Rank 1 NO TASK
+Rank 14 -> Rank 1 NO TASK
+Rank 15 -> Rank 1 NO TASK
+Rank 0 -> Rank 15 NO TASK
+Rank 1 -> Rank 15 NO TASK
+Rank 2 -> Rank 15 NO TASK
+Rank 3 -> Rank 15 NO TASK
+Rank 4 -> Rank 15 NO TASK
+Rank 5 -> Rank 15 NO TASK
+Rank 6 -> Rank 15 NO TASK
+Rank 7 -> Rank 15 NO TASK
+Rank 8 -> Rank 15 NO TASK
+Rank 9 -> Rank 15 NO TASK
+Rank 10 -> Rank 15 NO TASK
+Rank 11 -> Rank 15 NO TASK
+Rank 12 -> Rank 15 NO TASK
+Rank 13 -> Rank 15 NO TASK
+Rank 14 -> Rank 15 NO TASK
+Rank 0 -> Rank 14 NO TASK
+Rank 1 -> Rank 14 NO TASK
+Rank 2 -> Rank 14 NO TASK
+Rank 3 -> Rank 14 NO TASK
+Rank 4 -> Rank 14 NO TASK
+Rank 5 -> Rank 14 NO TASK
+Rank 6 -> Rank 14 NO TASK
+Rank 7 -> Rank 14 NO TASK
+Rank 8 -> Rank 14 NO TASK
+Rank 9 -> Rank 14 NO TASK
+Rank 10 -> Rank 14 NO TASK
+Rank 11 -> Rank 14 NO TASK
+Rank 12 -> Rank 14 NO TASK
+Rank 13 -> Rank 14 NO TASK
+Rank 15 -> Rank 14 NO TASK
+Rank 15 finished iter 0, tasks_done=80
+Rank 14 finished iter 0, tasks_done=72
+Rank 1 finished iter 0, tasks_done=79
+Rank 12 finished iter 0, tasks_done=78
+Rank 2 finished iter 0, tasks_done=90
+Rank 13 finished iter 0, tasks_done=82
+Rank 3 finished iter 0, tasks_done=74
+Rank 4 finished iter 0, tasks_done=81
+Rank 5 finished iter 0, tasks_done=77
+Rank 6 finished iter 0, tasks_done=81
+Rank 8 finished iter 0, tasks_done=90
+Rank 7 finished iter 0, tasks_done=85
+Rank 9 finished iter 0, tasks_done=78
+Rank 0 finished iter 0, tasks_done=82
+Rank 10 finished iter 0, tasks_done=83
+Rank 11 finished iter 0, tasks_done=84
+
+===========================
+Total time: 7.2325 sec
+Total tasks done: 1296 (expected ~1300)
+Global sum: 1.928438e+10
+===========================
+Time: 8.15 seconds
+==============================
+Running with 8 MPI processes
+Rank 0 -> Rank 1 SEND task 298
+Rank 1 GOT task 298 from Rank 0
+Rank 0 -> Rank 1 SEND task 432
+Rank 1 GOT task 432 from Rank 0
+Rank 0 -> Rank 1 SEND task 618
+Rank 1 GOT task 618 from Rank 0
+Rank 0 -> Rank 1 SEND task 423
+Rank 1 GOT task 423 from Rank 0
+Rank 0 -> Rank 1 SEND task 873
+Rank 1 GOT task 873 from Rank 0
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 0 SEND task 965
+Rank 0 GOT task 965 from Rank 2
+Rank 1 GOT task 653 from Rank 2
+Rank 2 -> Rank 1 SEND task 653
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 SEND task 768
+Rank 3 GOT task 768 from Rank 2
+Rank 0 -> Rank 1 NO TASK
+Rank 1 GOT task 905 from Rank 2
+Rank 2 -> Rank 1 SEND task 905
+Rank 1 -> Rank 0 NO TASK
+Rank 0 GOT task 728 from Rank 2
+Rank 2 -> Rank 0 SEND task 728
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 SEND task 120
+Rank 3 GOT task 120 from Rank 2
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 SEND task 21
+Rank 3 GOT task 21 from Rank 2
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 SEND task 384
+Rank 3 GOT task 384 from Rank 2
+Rank 0 -> Rank 1 NO TASK
+Rank 1 GOT task 973 from Rank 2
+Rank 2 -> Rank 1 SEND task 973
+Rank 0 -> Rank 6 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 0 -> Rank 4 NO TASK
+Rank 2 -> Rank 6 SEND task 559
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 6 GOT task 559 from Rank 2
+Rank 0 GOT task 89 from Rank 5
+Rank 5 -> Rank 0 SEND task 89
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 3 GOT task 841 from Rank 5
+Rank 4 -> Rank 3 NO TASK
+Rank 4 GOT task 760 from Rank 5
+Rank 5 -> Rank 3 SEND task 841
+Rank 5 -> Rank 4 SEND task 760
+Rank 0 GOT task 673 from Rank 5
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 5 -> Rank 0 SEND task 673
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 0 -> Rank 6 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 4 -> Rank 2 NO TASK
+Rank 2 GOT task 896 from Rank 5
+Rank 5 -> Rank 2 SEND task 896
+Rank 5 -> Rank 6 SEND task 836
+Rank 6 GOT task 836 from Rank 5
+Rank 0 -> Rank 4 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 4 -> Rank 1 NO TASK
+Rank 0 GOT task 430 from Rank 5
+Rank 1 GOT task 730 from Rank 5
+Rank 4 GOT task 251 from Rank 5
+Rank 5 -> Rank 4 SEND task 251
+Rank 5 -> Rank 0 SEND task 430
+Rank 5 -> Rank 1 SEND task 730
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 4 -> Rank 3 NO TASK
+Rank 3 GOT task 743 from Rank 5
+Rank 5 -> Rank 3 SEND task 743
+Rank 0 -> Rank 4 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 4 GOT task 396 from Rank 5
+Rank 5 -> Rank 4 SEND task 396
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 0 GOT task 190 from Rank 5
+Rank 5 -> Rank 0 SEND task 190
+Rank 0 -> Rank 6 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 0 -> Rank 2 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 5 -> Rank 6 SEND task 71
+Rank 6 GOT task 71 from Rank 5
+Rank 1 -> Rank 2 NO TASK
+Rank 0 -> Rank 4 NO TASK
+Rank 0 -> Rank 6 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 1 -> Rank 4 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 2 -> Rank 4 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 3 -> Rank 4 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 4 -> Rank 2 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 4 -> Rank 1 NO TASK
+Rank 0 GOT task 89 from Rank 7
+Rank 1 GOT task 124 from Rank 7
+Rank 5 -> Rank 2 NO TASK
+Rank 5 -> Rank 4 NO TASK
+Rank 5 -> Rank 6 NO TASK
+Rank 5 -> Rank 0 NO TASK
+Rank 5 -> Rank 1 NO TASK
+Rank 6 -> Rank 0 NO TASK
+Rank 6 -> Rank 1 NO TASK
+Rank 6 -> Rank 2 NO TASK
+Rank 6 GOT task 611 from Rank 7
+Rank 7 -> Rank 6 SEND task 611
+Rank 7 -> Rank 0 SEND task 89
+Rank 7 -> Rank 1 SEND task 124
+Rank 7 -> Rank 2 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 0 -> Rank 3 NO TASK
+Rank 6 -> Rank 4 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 4 -> Rank 0 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 4 -> Rank 3 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 5 -> Rank 0 NO TASK
+Rank 5 -> Rank 3 NO TASK
+Rank 6 -> Rank 0 NO TASK
+Rank 6 -> Rank 3 NO TASK
+Rank 7 -> Rank 4 NO TASK
+Rank 7 -> Rank 0 NO TASK
+Rank 7 -> Rank 3 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 4 -> Rank 1 NO TASK
+Rank 5 -> Rank 1 NO TASK
+Rank 6 -> Rank 1 NO TASK
+Rank 7 -> Rank 1 NO TASK
+Rank 0 -> Rank 5 NO TASK
+Rank 1 -> Rank 5 NO TASK
+Rank 2 -> Rank 5 NO TASK
+Rank 3 -> Rank 5 NO TASK
+Rank 4 -> Rank 5 NO TASK
+Rank 6 -> Rank 5 NO TASK
+Rank 7 -> Rank 5 NO TASK
+Rank 0 -> Rank 6 NO TASK
+Rank 1 -> Rank 6 NO TASK
+Rank 2 -> Rank 6 NO TASK
+Rank 3 -> Rank 6 NO TASK
+Rank 4 -> Rank 6 NO TASK
+Rank 5 -> Rank 6 NO TASK
+Rank 7 -> Rank 6 NO TASK
+Rank 0 -> Rank 7 NO TASK
+Rank 1 -> Rank 7 NO TASK
+Rank 2 -> Rank 7 NO TASK
+Rank 3 -> Rank 7 NO TASK
+Rank 4 -> Rank 7 NO TASK
+Rank 5 -> Rank 7 NO TASK
+Rank 6 -> Rank 7 NO TASK
+Rank 7 finished iter 0, tasks_done=159
+Rank 0 finished iter 0, tasks_done=164
+Rank 1 finished iter 0, tasks_done=172
+Rank 2 finished iter 0, tasks_done=153
+Rank 3 finished iter 0, tasks_done=168
+Rank 4 finished iter 0, tasks_done=165
+Rank 5 finished iter 0, tasks_done=149
+Rank 6 finished iter 0, tasks_done=166
+
+===========================
+Total time: 14.4962 sec
+Total tasks done: 1296 (expected ~1300)
+Global sum: 1.975199e+10
+===========================
+Time: 14.55 seconds
+==============================
+Running with 4 MPI processes
+Rank 0 -> Rank 1 SEND task 719
+Rank 1 GOT task 719 from Rank 0
+Rank 0 -> Rank 1 SEND task 952
+Rank 1 GOT task 952 from Rank 0
+Rank 0 -> Rank 1 SEND task 183
+Rank 1 GOT task 183 from Rank 0
+Rank 0 -> Rank 3 SEND task 728
+Rank 3 GOT task 728 from Rank 0
+Rank 0 -> Rank 1 SEND task 18
+Rank 1 GOT task 18 from Rank 0
+Rank 0 -> Rank 1 SEND task 80
+Rank 1 GOT task 80 from Rank 0
+Rank 0 -> Rank 1 SEND task 719
+Rank 1 GOT task 719 from Rank 0
+Rank 0 -> Rank 3 SEND task 652
+Rank 3 GOT task 652 from Rank 0
+Rank 0 -> Rank 1 SEND task 436
+Rank 1 GOT task 436 from Rank 0
+Rank 0 -> Rank 3 SEND task 386
+Rank 3 GOT task 386 from Rank 0
+Rank 0 -> Rank 1 SEND task 745
+Rank 1 GOT task 745 from Rank 0
+Rank 0 -> Rank 3 SEND task 120
+Rank 3 GOT task 120 from Rank 0
+Rank 0 -> Rank 3 SEND task 259
+Rank 3 GOT task 259 from Rank 0
+Rank 0 -> Rank 1 SEND task 475
+Rank 1 GOT task 475 from Rank 0
+Rank 0 -> Rank 3 SEND task 722
+Rank 3 GOT task 722 from Rank 0
+Rank 0 -> Rank 1 NO TASK
+Rank 1 GOT task 935 from Rank 2
+Rank 2 -> Rank 1 SEND task 935
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 SEND task 575
+Rank 3 GOT task 575 from Rank 2
+Rank 1 -> Rank 0 NO TASK
+Rank 2 -> Rank 0 NO TASK
+Rank 3 -> Rank 0 NO TASK
+Rank 0 -> Rank 3 NO TASK
+Rank 1 -> Rank 3 NO TASK
+Rank 2 -> Rank 3 NO TASK
+Rank 0 -> Rank 1 NO TASK
+Rank 2 -> Rank 1 NO TASK
+Rank 3 -> Rank 1 NO TASK
+Rank 0 -> Rank 2 NO TASK
+Rank 1 -> Rank 2 NO TASK
+Rank 3 -> Rank 2 NO TASK
+Rank 0 finished iter 0, tasks_done=310
+Rank 1 finished iter 0, tasks_done=335
+Rank 2 finished iter 0, tasks_done=323
+Rank 3 finished iter 0, tasks_done=332
+
+===========================
+Total time: 14.5210 sec
+Total tasks done: 1300 (expected ~1300)
+Global sum: 1.994194e+10
+===========================
+Time: 14.58 seconds
+==============================
+Running with 2 MPI processes
+Rank 0 -> Rank 1 SEND task 610
+Rank 1 GOT task 610 from Rank 0
+Rank 0 -> Rank 1 SEND task 54
+Rank 1 GOT task 54 from Rank 0
+Rank 0 -> Rank 1 SEND task 559
+Rank 1 GOT task 559 from Rank 0
+Rank 0 -> Rank 1 SEND task 470
+Rank 1 GOT task 470 from Rank 0
+Rank 0 -> Rank 1 SEND task 168
+Rank 1 GOT task 168 from Rank 0
+Rank 0 -> Rank 1 SEND task 992
+Rank 1 GOT task 992 from Rank 0
+Rank 0 -> Rank 1 SEND task 168
+Rank 1 GOT task 168 from Rank 0
+Rank 0 -> Rank 1 SEND task 720
+Rank 1 GOT task 720 from Rank 0
+Rank 0 -> Rank 1 SEND task 178
+Rank 1 GOT task 178 from Rank 0
+Rank 0 -> Rank 1 SEND task 97
+Rank 1 GOT task 97 from Rank 0
+Rank 0 -> Rank 1 SEND task 253
+Rank 1 GOT task 253 from Rank 0
+Rank 0 -> Rank 1 SEND task 778
+Rank 1 GOT task 778 from Rank 0
+Rank 0 -> Rank 1 SEND task 487
+Rank 1 GOT task 487 from Rank 0
+Rank 0 -> Rank 1 SEND task 568
+Rank 1 GOT task 568 from Rank 0
+Rank 0 -> Rank 1 SEND task 700
+Rank 1 GOT task 700 from Rank 0
+Rank 0 -> Rank 1 SEND task 830
+Rank 1 GOT task 830 from Rank 0
+Rank 0 -> Rank 1 NO TASK
+Rank 1 -> Rank 0 NO TASK
+Rank 0 finished iter 0, tasks_done=634
+Rank 1 finished iter 0, tasks_done=666
+
+===========================
+Total time: 28.5323 sec
+Total tasks done: 1300 (expected ~1300)
+Global sum: 1.997650e+10
+===========================
+Time: 28.59 seconds
+==============================
+Running with 1 MPI processes
+Rank 0 finished iter 0, tasks_done=1300
+
+===========================
+Total time: 58.7619 sec
+Total tasks done: 1300 (expected ~1300)
+Global sum: 2.051710e+10
+===========================
+Time: 58.82 seconds
+hpcuser15@clu:~/lab5> 
